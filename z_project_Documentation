@@ -1,0 +1,49 @@
+RAILWAY RESERVATION SYSTEM
+PROJECT REPORT
+
+TEAM TECH CHALLENGERS
+Team Leader:
+
+1.Madhumitha
+
+Team Members:
+
+2. K. Bhavya Sree
+
+3. Patil Manaswini
+
+4. N. Manogna
+
+5. S. Musfira
+
+1. Abstract
+The Railway Reservation System is a web-based application designed to simplify the process of searching trains and booking tickets online. It provides users with an easy way to access train information, check availability, and manage reservations. The system aims to reduce manual work and provide a convenient booking experience.
+
+2. Introduction
+The Railway Reservation System is developed to make railway ticket booking easier and faster. Users can search for trains, view available information, and manage their bookings through a website. The system provides a simple and user-friendly interface.
+
+3. Objectives
+To develop a user-friendly railway reservation website.
+
+To provide easy train searching functionality.
+
+To simplify online ticket booking.
+
+To maintain passenger and booking information.
+
+To provide convenient ticket management.
+
+4. Existing System
+The traditional railway reservation process may involve visiting reservation counters and waiting in queues. It can require more time and manual effort. Managing passenger information manually can also create difficulties.
+
+5. Proposed System
+The proposed system provides an online platform for railway reservation. Users can access train details and reservation features through the website. It simplifies booking operations and improves the overall user experience.
+
+6. Technologies Used
+Technology            Purpose 
+HTML                Webpage structure 
+CSS                 Website styling 
+JavaScript          Interactive functionality 
+Backend             Server-side operations 
+Database            Data storage
+Web hosting         Online deployment

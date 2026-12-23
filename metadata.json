@@ -1,0 +1,8 @@
+{
+  "name": "Remix RailReserve",
+  "description": "Smart train ticket booking, route discovery, PNR management, and railway operations portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
